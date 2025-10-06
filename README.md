@@ -29,8 +29,8 @@ A modern hotel booking platform built with **React**. This web application allow
 - **Frontend:** React, JSX, CSS Modules / TailwindCSS 
 - **Authentication:** Clerk
 - **Routing:** React Router
-- **State Management:** useState, useEffect (or Context API if used)
-- **Backend:** (Add if applicable – Firebase, Express.js, etc.)
+- **State Management:** useState, useEffect
+
 
 ---
 
@@ -78,17 +78,7 @@ npm run dev
 
 
 
----
 
-## ✅ To Do / Roadmap
-
-* [ ] Add room booking functionality
-* [ ] Integrate payments (Stripe/PayPal)
-* [ ] Add image upload (e.g., Cloudinary or Firebase)
-* [ ] Role-based routing (admin, owner, user)
-* [ ] Booking history page for users
-
----
 
 ## 📜 License
 
